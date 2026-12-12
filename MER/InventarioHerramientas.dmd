@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="InventarioHerramientas" id="A5155A50-5F91-3760-E4E4-3EDB64473F75" version="3.5">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:46:13 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>A5155A50-5F91-3760-E4E4-3EDB64473F75</designId>
+</OSDM_Design>

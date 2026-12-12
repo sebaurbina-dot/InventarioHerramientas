@@ -1,0 +1,151 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="DB9D6AA6-3CF6-83A2-9DCB-2F1D31244BC3" name="HERRAMIENTA">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 10:24:36 UTC</createdTime>
+<generatorID>7E328FDE-E9CE-4F70-B95B-A14C078FA3A5</generatorID>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<engineerTo>
+<item key="3AD9C4CF-3C93-AA3D-FFFE-2E74E7E65A77" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID" id="810917AD-B8C3-5BA8-0104-F99EBA788EEF">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 10:24:36 UTC</createdTime>
+<generatorID>7E4F73FF-89DF-D028-137D-2A9BAD287897</generatorID>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<engineerTo>
+<item key="3AD9C4CF-3C93-AA3D-FFFE-2E74E7E65A77" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,10,0</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CODIGO" id="E301001D-87D6-7232-248B-94AFCC5D0025">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 10:24:36 UTC</createdTime>
+<generatorID>146CEC4C-503B-A57D-F599-06F3974900B5</generatorID>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<engineerTo>
+<item key="3AD9C4CF-3C93-AA3D-FFFE-2E74E7E65A77" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NOMBRE" id="AAD737E4-7558-963C-82D8-63600E3C398E">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 10:24:36 UTC</createdTime>
+<generatorID>F1E1E145-B5B5-70D3-A388-BB64B121485B</generatorID>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<engineerTo>
+<item key="3AD9C4CF-3C93-AA3D-FFFE-2E74E7E65A77" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="TIPO" id="F93BE3F3-B22F-41C3-E91D-2AB570646952">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 10:24:36 UTC</createdTime>
+<generatorID>43E0916F-72D3-8F7D-838B-8B6D5131660A</generatorID>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<engineerTo>
+<item key="3AD9C4CF-3C93-AA3D-FFFE-2E74E7E65A77" value="true"/>
+</engineerTo>
+<constraintName>CK_TIPO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;Electrica&apos;" description=""/>
+<valueDef value="&apos;Manual&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>10 BYTE,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="GARANTIA FIJA" id="FE44F578-0A9B-75B2-4476-FBD33E87790C">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 10:24:36 UTC</createdTime>
+<generatorID>BC2AA148-0759-9460-E0AE-A3733220D0A3</generatorID>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<engineerTo>
+<item key="3AD9C4CF-3C93-AA3D-FFFE-2E74E7E65A77" value="true"/>
+</engineerTo>
+<constraintName>CK_GARANTIA</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="garantia_fija &gt; 0"/>
+<implementationDef dbType="Oracle Database 21c" definition="garantia_fija &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,12,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="VALOR REPOSICION" id="2C6218C6-A858-9C85-D197-B3236900A4C3">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 10:24:36 UTC</createdTime>
+<generatorID>C95B4E98-0F6A-BDFC-51A5-DB46A5AC9043</generatorID>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<engineerTo>
+<item key="3AD9C4CF-3C93-AA3D-FFFE-2E74E7E65A77" value="true"/>
+</engineerTo>
+<constraintName>CK_REPOSICION</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="valor_reposicion &gt; 0"/>
+<implementationDef dbType="Oracle Database 21c" definition="valor_reposicion &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,12,2</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="664E31AC-75DB-5883-D01E-F8CC8A266140" name="PK HERRAMIENTA">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 10:24:36 UTC</createdTime>
+<generatorID>D9C74848-884F-4A25-4178-04A61E67E13A</generatorID>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<engineerTo>
+<item key="3AD9C4CF-3C93-AA3D-FFFE-2E74E7E65A77" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>810917AD-B8C3-5BA8-0104-F99EBA788EEF</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="6B4BDCEB-F87C-84EB-43D0-87010A94C82D" name="UQ CODIGO">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 10:24:36 UTC</createdTime>
+<generatorID>C501F00D-856B-9697-91B9-249803C06270</generatorID>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<engineerTo>
+<item key="3AD9C4CF-3C93-AA3D-FFFE-2E74E7E65A77" value="true"/>
+</engineerTo>
+<usedAttributes>
+<attributeRef>E301001D-87D6-7232-248B-94AFCC5D0025</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

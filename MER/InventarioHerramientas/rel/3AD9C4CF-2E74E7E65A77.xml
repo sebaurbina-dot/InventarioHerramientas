@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="3AD9C4CF-3C93-AA3D-FFFE-2E74E7E65A77" mainViewID="0021D5DB-CDB8-A756-D3FB-C81C354BB4B4">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:46:20 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>01F6E6D1-21D0-CFBD-ABDD-3988D1813575</selectedRDBMSSite>
+<importConnectionStamps>
+<importConnectionStamp class="oracle.dbtools.crest.imports.DBConnectionStamp">
+<connName>HERRAMIENTAS</connName>
+<connUser>HERRAMIENTAS</connUser>
+<connType>1</connType>
+</importConnectionStamp>
+</importConnectionStamps>
+</relationalModel>

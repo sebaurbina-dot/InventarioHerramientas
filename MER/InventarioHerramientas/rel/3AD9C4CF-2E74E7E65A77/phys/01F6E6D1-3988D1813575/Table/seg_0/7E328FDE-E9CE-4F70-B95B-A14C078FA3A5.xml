@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="HERRAMIENTA" directorySegmentName="seg_0" id="7E328FDE-E9CE-4F70-B95B-A14C078FA3A5">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:54:49 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<schemaObject>2E722D40-A9BB-5C18-4609-FCA4648C57A4</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>A97024D1-7EA2-470B-78D1-AA8609D6B7D9</segment>
+<tableSpace>B8389699-F0EE-7EF5-2D58-DAA41DBC1F71</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="CODIGO" id="146CEC4C-503B-A57D-F599-06F3974900B5">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:54:50 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TIPO" id="43E0916F-72D3-8F7D-838B-8B6D5131660A">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:54:50 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID" id="7E4F73FF-89DF-D028-137D-2A9BAD287897">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:54:50 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="GARANTIA_FIJA" id="BC2AA148-0759-9460-E0AE-A3733220D0A3">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:54:50 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="VALOR_REPOSICION" id="C95B4E98-0F6A-BDFC-51A5-DB46A5AC9043">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:54:50 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="NOMBRE" id="F1E1E145-B5B5-70D3-A388-BB64B121485B">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:54:50 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_HERRAMIENTA" id="43D09119-8217-0FDC-9ADD-1255CD63F4B0">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:54:57 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<schemaObject>2E722D40-A9BB-5C18-4609-FCA4648C57A4</schemaObject>
+<segment>9D49D589-A44D-ADDA-8C99-F6F3CC8B58EC</segment>
+<tableSpace>B8389699-F0EE-7EF5-2D58-DAA41DBC1F71</tableSpace>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="UQ_CODIGO" id="6CBCA4BC-31C2-2188-DE24-8CFA89429C4C">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:54:57 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<schemaObject>2E722D40-A9BB-5C18-4609-FCA4648C57A4</schemaObject>
+<segment>9D49D589-A44D-ADDA-8C99-F6F3CC8B58EC</segment>
+<tableSpace>B8389699-F0EE-7EF5-2D58-DAA41DBC1F71</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_HERRAMIENTA" id="D9C74848-884F-4A25-4178-04A61E67E13A">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:55:02 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<segment>9D49D589-A44D-ADDA-8C99-F6F3CC8B58EC</segment>
+<tableSpace>B8389699-F0EE-7EF5-2D58-DAA41DBC1F71</tableSpace>
+<existingIndex>43D09119-8217-0FDC-9ADD-1255CD63F4B0</existingIndex>
+<indexSegment>9D49D589-A44D-ADDA-8C99-F6F3CC8B58EC</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="UQ_CODIGO" id="C501F00D-856B-9697-91B9-249803C06270">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:55:02 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<segment>9D49D589-A44D-ADDA-8C99-F6F3CC8B58EC</segment>
+<tableSpace>B8389699-F0EE-7EF5-2D58-DAA41DBC1F71</tableSpace>
+<existingIndex>6CBCA4BC-31C2-2188-DE24-8CFA89429C4C</existingIndex>
+<indexSegment>9D49D589-A44D-ADDA-8C99-F6F3CC8B58EC</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

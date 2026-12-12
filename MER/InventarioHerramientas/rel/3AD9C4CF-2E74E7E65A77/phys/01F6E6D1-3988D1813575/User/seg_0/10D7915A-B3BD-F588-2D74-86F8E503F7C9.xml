@@ -1,0 +1,9 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<UserOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UserOraclev10g" name="HERRAMIENTAS" directorySegmentName="seg_0" id="10D7915A-B3BD-F588-2D74-86F8E503F7C9">
+<sourceConnName>HERRAMIENTAS</sourceConnName>
+<sourceObjName>HERRAMIENTAS</sourceObjName>
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:54:46 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<schemaObject>2E722D40-A9BB-5C18-4609-FCA4648C57A4</schemaObject>
+</UserOraclev10g>

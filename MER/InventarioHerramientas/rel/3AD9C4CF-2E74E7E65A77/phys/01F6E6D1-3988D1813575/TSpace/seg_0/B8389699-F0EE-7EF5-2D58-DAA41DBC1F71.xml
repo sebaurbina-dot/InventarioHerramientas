@@ -1,0 +1,11 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableSpaceOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TableSpaceOraclev10g" name="USERS" directorySegmentName="seg_0" id="B8389699-F0EE-7EF5-2D58-DAA41DBC1F71">
+<sourceConnName>HERRAMIENTAS</sourceConnName>
+<sourceObjSchema>HERRAMIENTAS</sourceObjSchema>
+<sourceObjName>USERS</sourceObjName>
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:54:49 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+<emUniformSize>0</emUniformSize>
+<extentManagement>LOCAL</extentManagement>
+</TableSpaceOraclev10g>

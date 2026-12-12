@@ -1,0 +1,6 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<SchemaObject class="oracle.dbtools.crest.model.design.relational.SchemaObject" name="HERRAMIENTAS" directorySegmentName="seg_0" id="2E722D40-A9BB-5C18-4609-FCA4648C57A4">
+<createdBy>Notebook</createdBy>
+<createdTime>2026-12-12 09:54:49 UTC</createdTime>
+<ownerDesignName>InventarioHerramientas</ownerDesignName>
+</SchemaObject>
