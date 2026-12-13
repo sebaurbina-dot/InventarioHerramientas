@@ -76,7 +76,8 @@ public class HelloController {
 
         txtBuscar.textProperty().addListener((observable, oldValue, newValue) -> {
             String buscar = newValue == null ? "" : newValue.trim().toLowerCase();
-            filtradas.setPredicate(h -> h.getCodigo().toLowerCase().contains(buscar));
+            filtradas.setPredicate(herramienta -> herramienta.getCodigo().toLowerCase().contains(buscar) ||
+                    herramienta.getNombre().toLowerCase().contains(buscar));
         });
         tablaHerramientas.getSelectionModel().selectedItemProperty().addListener(
                 (observable, oldValue, herramienta) -> {
@@ -142,8 +143,44 @@ public class HelloController {
             mostrarError("Ya existe una herramienta con ese codigo.");
             return;
         }
+        long id = seleccionada == null ? siguienteId : seleccionada.getId();
+        Herramienta nueva;
+        if ("Manual". equals(tipo)) {
+            nueva = new Manual(id, codigo, nombre, monto);
+        } else {
+            nueva = new Electrica(id, codigo, nombre, monto);
+        }
+        if (seleccionada == null) {
+            herramientas.add(nueva);
+            siguienteId++;
+        } else {
+            int posicion = herramientas.indexOf(seleccionada);
+            herramientas.set(posicion, nueva);
+        }
+        onNuevo();
 
     }
+
+    @FXML
+    private void onEliminar() {
+        Herramienta seleccionada = tablaHerramientas.getSelectionModel().getSelectedItem();
+        if (seleccionada == null) {
+            mostrarError("Seleccione una Herramienta para eliminar.");
+            return;
+        }
+        Alert confirmacion = new Alert(
+                Alert.AlertType.CONFIRMATION,"¿Seguro segurito que quieres eliminar esta herramienta?",
+                ButtonType.YES,
+                ButtonType.NO
+        );
+        confirmacion.setTitle("Confirmar Eliminacion");
+        confirmacion.setHeaderText(null);
+        if (confirmacion.showAndWait().orElse(ButtonType.NO) == ButtonType.YES) {
+            herramientas.remove(seleccionada);
+            onNuevo();
+        }
+    }
+
     private void mostrarError(String mensaje) {
         Alert alerta = new Alert(Alert.AlertType.ERROR);
         alerta.setTitle("Error");
