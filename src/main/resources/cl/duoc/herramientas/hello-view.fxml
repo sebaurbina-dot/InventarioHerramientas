@@ -6,21 +6,20 @@
 
 <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="650.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.herramientas.HelloController">
    <children>
-      <Label layoutX="348.0" layoutY="25.0" text="INVENTARIO DE HERRAMIENTAS">
+      <Label layoutX="296.0" layoutY="25.0" text="INVENTARIO DE HERRAMIENTAS">
          <font>
             <Font name="System Bold" size="26.0" />
          </font>
       </Label>
       <TextField fx:id="txtBuscar" layoutX="14.0" layoutY="85.0" prefHeight="25.0" prefWidth="543.0" promptText="Buscar por nombre o codigo..." />
-      <TableView fx:id="tablaHerramientas" layoutX="14.0" layoutY="130.0" prefHeight="253.0" prefWidth="543.0">
+      <TableView fx:id="tablaHerramientas" layoutX="14.0" layoutY="130.0" prefHeight="450.0" prefWidth="560.0">
         <columns>
-          <TableColumn fx:id="colCodigo" prefWidth="75.0" text="Codigo" />
-          <TableColumn fx:id="colNombre" prefWidth="75.0" text="Nombre" />
-            <TableColumn fx:id="colTipo" prefWidth="75.0" text="Tipo" />
-            <TableColumn fx:id="colGarantia" prefWidth="202.0" text="Resultado(Garantia)" />
+          <TableColumn fx:id="colCodigo" prefWidth="90.0" text="Codigo" />
+          <TableColumn fx:id="colNombre" prefWidth="180.0" text="Nombre" />
+            <TableColumn fx:id="colTipo" prefWidth="100.0" text="Tipo" />
+            <TableColumn fx:id="colGarantia" prefWidth="170.0" text="Resultado(Garantia)" />
         </columns>
       </TableView>
-      <TextField layoutX="579.0" layoutY="128.0" prefHeight="34.0" prefWidth="235.0" text="Detalle de la Herramienta" />
       <Label layoutX="582.0" layoutY="188.0" prefHeight="25.0" prefWidth="59.0" text="Codigo:" />
       <TextField fx:id="txtCodigo" layoutX="648.0" layoutY="188.0" prefHeight="25.0" prefWidth="166.0" />
       <Label layoutX="582.0" layoutY="240.0" text="Nombre:" />
@@ -29,9 +28,14 @@
       <Label fx:id="lblGarantia" layoutX="579.0" layoutY="340.0" text="Garantia:" />
       <ComboBox fx:id="cmbTipo" layoutX="648.0" layoutY="285.0" prefHeight="25.0" prefWidth="166.0" promptText="Seleccione tipo..." />
       <TextField fx:id="txtGarantia" layoutX="648.0" layoutY="336.0" prefHeight="25.0" prefWidth="166.0" />
-      <Button fx:id="btnNuevo" layoutX="14.0" layoutY="418.0" mnemonicParsing="false" onAction="#onNuevo" prefHeight="25.0" prefWidth="200.0" style="-fx-background-color: #16A34A;; -fx-text-fill: white;; -fx-font-weight: bold;; -fx-background-radius: 8;;" text="+ Nuevo" />
-      <Button fx:id="btnGuardar" layoutX="239.0" layoutY="418.0" mnemonicParsing="false" onAction="#onGuardar" prefHeight="25.0" prefWidth="200.0" style="-fx-background-color: #2563EB; -fx-text-fill: white; -fx-font-weight: bold;; -fx-background-radius: 8;;" text="Guardar" />
-      <Button fx:id="btnCancelar" layoutX="482.0" layoutY="418.0" mnemonicParsing="false" onAction="#onCancelar" prefHeight="25.0" prefWidth="200.0" style="-fx-background-color: #F5930B; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8;" text="X Cancelar" />
-      <Button fx:id="btnEliminar" layoutX="731.0" layoutY="418.0" mnemonicParsing="false" onAction="#onEliminar" prefWidth="200.0" style="-fx-background-color: #DC2626; -fx-text-fill: white;; -fx-font-weight: bold;; -fx-background-radius: 8;;" text="Eliminar" />
+      <Button fx:id="btnNuevo" layoutX="14.0" layoutY="600.0" mnemonicParsing="false" onAction="#onNuevo" prefHeight="25.0" prefWidth="200.0" style="-fx-background-color: #16A34A;; -fx-text-fill: white;; -fx-font-weight: bold;; -fx-background-radius: 8;;" text="+ Nuevo" />
+      <Button fx:id="btnGuardar" layoutX="239.0" layoutY="600.0" mnemonicParsing="false" onAction="#onGuardar" prefHeight="25.0" prefWidth="200.0" style="-fx-background-color: #2563EB; -fx-text-fill: white; -fx-font-weight: bold;; -fx-background-radius: 8;;" text="Guardar" />
+      <Button fx:id="btnCancelar" layoutX="482.0" layoutY="600.0" mnemonicParsing="false" onAction="#onCancelar" prefHeight="25.0" prefWidth="200.0" style="-fx-background-color: #F5930B; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8;" text="X Cancelar" />
+      <Button fx:id="btnEliminar" layoutX="731.0" layoutY="600.0" mnemonicParsing="false" onAction="#onEliminar" prefWidth="200.0" style="-fx-background-color: #DC2626; -fx-text-fill: white;; -fx-font-weight: bold;; -fx-background-radius: 8;;" text="Eliminar" />
+      <Label layoutX="604.0" layoutY="122.0" text="Detalle de la Herramienta">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
    </children>
 </AnchorPane>
