@@ -19,6 +19,6 @@ public final class ConexionBD {
             );
         }
 
-        return DriverManager.getConnection(url, "inventario", clave);
+        return DriverManager.getConnection(url, "HERRAMIENTAS", clave);
     }
 }
