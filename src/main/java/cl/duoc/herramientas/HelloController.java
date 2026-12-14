@@ -5,8 +5,6 @@ import javafx.beans.property.SimpleStringProperty;
 import javafx.scene.control.TableColumn;
 import javafx.fxml.FXML;
 import javafx.scene.control.TableView;
-import javafx.beans.property.SimpleLongProperty;
-
 import java.math.BigDecimal;
 import java.text.NumberFormat;
 import java.util.Locale;
